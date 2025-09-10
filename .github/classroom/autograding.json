@@ -1,0 +1,204 @@
+{
+  "tests": [
+    {
+      "name": "Test 1 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/1matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/1det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 1 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/1matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/1inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 2 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/2matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/2det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 2 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/2matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/2inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 3 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/3matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/3det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 3 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/3matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/3inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 4 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/4matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/4det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 4 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/4matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/4inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 5 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/5matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/5det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 5 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/5matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/5inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 6 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/6matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/6det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 6 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/6matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/6inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 7 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/7matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/7det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 7 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/7matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/7inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 8 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/8matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/8det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 8 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/8matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/8inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 9 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/9matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/9det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 9 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/9matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/9inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+	{
+      "name": "Test 10 (det)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -det tests/10matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/10det.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "Test 10 (inv)",
+      "setup": "",
+      "run": "timeout 1 ./matrixcalc -inv tests/10matrix.txt output.txt && numdiff -a 1.0e-6 -q output.txt tests/10inv.txt",
+      "input": "",
+      "output": "",
+      "comparison": "include",
+      "timeout": 1,
+      "points": 1
+    }
+  ]
+}
